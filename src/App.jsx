@@ -31,12 +31,8 @@ export default function App() {
       <Menu />
       
       <main className="conteudo-principal">
-           <h1>Bem-vindo ao sistema</h1>
-           <Mensagem />
-
-           <address className = "informacoes"> 
-              contato: 49 9999-0000
-           </address>
+        
+          
 
         <Routes>
           
